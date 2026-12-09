@@ -3,34 +3,100 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>EXO Studios</title>
-<style>
-  body { margin: 0; background: #1c2448; color: #fff; font: 17px/1.6 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
-  main { max-width: 760px; margin: 0 auto; padding: 48px 22px 60px; }
-  h1 { font-size: 38px; letter-spacing: 3px; margin: 0 0 4px; }
-  h1 span { color: #fda900; }
-  .lead { color: #b9c2e0; margin: 0 0 32px; }
-  .game { background: #fff; color: #1c2448; border-radius: 14px; padding: 20px 22px; border-left: 8px solid #fda900; }
-  .game h2 { margin: 0 0 4px; font-size: 24px; }
-  .game p { margin: 0 0 12px; }
-  .game a { color: #2a52c9; font-weight: 600; margin-right: 18px; }
-  footer { margin-top: 40px; color: #b9c2e0; font-size: 14px; }
-  footer a { color: #fda900; }
-</style>
+<title>EXO Studios | Mobile games from the UK</title>
+<meta name="description" content="EXO Studios is an independent UK studio making mobile games for iPhone and Android. Our first game is Gridworks, a robot puzzle game.">
+<meta name="theme-color" content="#1c2448">
+<meta property="og:title" content="EXO Studios | Mobile games from the UK">
+<meta property="og:description" content="EXO Studios is an independent UK studio making mobile games for iPhone and Android. Our first game is Gridworks, a robot puzzle game.">
+<meta property="og:image" content="/assets/img/og-image.png">
+<meta property="og:type" content="website">
+<link rel="icon" href="/assets/img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/archivo-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<main>
-  <h1>EXO <span>STUDIOS</span></h1>
-  <p class="lead">Independent games, made in the UK.</p>
+<a class="skip" href="#main">Skip to content</a>
 
-  <div class="game">
-    <h2>Gridworks</h2>
-    <p>Slide little delivery robots around a warehouse to get every crate to the right dock.</p>
-    <a href="gridworks/">Support</a>
-    <a href="gridworks/privacy/">Privacy policy</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="EXO Studios home"><img src="/assets/img/exo-logo-small.webp" alt="EXO Studios" width="480" height="192"></a>
+    <nav class="nav" aria-label="Main">
+      <a href="/games/">Games</a>
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+    </nav>
   </div>
+</header>
 
-  <footer>Contact: <a href="mailto:contactexostudios@gmail.com">contactexostudios@gmail.com</a></footer>
+<main id="main">
+  <section class="hero">
+    <div class="stage">
+      <span class="drop" aria-hidden="true"></span>
+      <span class="ring r1" aria-hidden="true"></span>
+      <span class="ring r2" aria-hidden="true"></span>
+      <span class="ring r3" aria-hidden="true"></span>
+      <h1><img class="logo" src="/assets/img/exo-logo.webp" alt="EXO Studios" width="1400" height="560" fetchpriority="high"></h1>
+    </div>
+    <p class="hero-line"><strong>Independent mobile games, made in the UK.</strong> Easy to pick up, fair to play, and built to last.</p>
+  </section>
+
+  <section class="block">
+    <div class="wrap feature">
+      <div>
+        <div class="game-id">
+          <img src="/assets/img/gridworks/icon.webp" alt="" width="360" height="360">
+          <div>
+            <h2>Gridworks</h2>
+            <p class="tagline">Slide robots. Deliver crates.</p>
+          </div>
+        </div>
+        <p>It's The Big Night at the depot and every crate has to go out before morning. Swipe a robot and it slides until something stops it. Plan your moves, get each crate to its matching dock, and beat par for three stars.</p>
+        <ul class="facts">
+          <li>500 levels across 10 depot worlds, every one checked by a solver so it can always be beaten</li>
+          <li>A new Daily Puzzle every day, with Game Center leaderboards</li>
+          <li>Free to play. Every level can be finished without paying</li>
+        </ul>
+        <div class="actions">
+          <span class="status">Coming soon to iPhone</span>
+          <a class="btn" href="/games/">See the game</a>
+        </div>
+      </div>
+      <div class="shots" aria-hidden="true">
+        <img src="/assets/img/gridworks/02_worlds.webp" alt="" width="540" height="1174" loading="lazy">
+        <img src="/assets/img/gridworks/01_slide.webp" alt="" width="540" height="1174">
+        <img src="/assets/img/gridworks/05_garage.webp" alt="" width="540" height="1174" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="strip">
+    <div class="wrap">
+      <div>
+        <h2>A small studio with simple rules</h2>
+        <p>EXO Studios is one developer in the UK doing the design, code, art, sound and support. No ads in the middle of play, no paywall in front of the fun, and your progress stays on your phone.</p>
+      </div>
+      <div class="actions">
+        <a class="btn" href="/about/">About the studio</a>
+        <a class="btn ghost" href="/contact/">Get in touch</a>
+      </div>
+    </div>
+  </section>
 </main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <a href="/" aria-label="EXO Studios home"><img src="/assets/img/exo-logo-small.webp" alt="EXO Studios" width="480" height="192" loading="lazy"></a>
+    <nav aria-label="Footer">
+      <a href="/games/">Games</a>
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+      <a href="/gridworks/">Gridworks support</a>
+      <a href="/gridworks/privacy/">Gridworks privacy policy</a>
+    </nav>
+    <p class="legal">&copy; 2026 EXO Studios. Post: Lytchett House, 13 Freeland Park, Wareham Road, Poole, Dorset, BH16 6FA, United Kingdom.</p>
+  </div>
+</footer>
 </body>
 </html>
